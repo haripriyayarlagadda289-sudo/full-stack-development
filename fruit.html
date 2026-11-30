@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Library Membership Page</title>
+</head>
+<body>
+
+<center>
+    <h1>STUDENT PRACTICE: LIBRARY MEMBERSHIP PAGE</h1>
+    <h3>Build this page using HTML only. Do not use CSS.</h3>
+</center>
+
+<hr>
+
+<h1>College Library Membership</h1>
+
+<p>Welcome to the <strong>college library.</strong>
+Explore books and build your knowledge.</p>
+
+<p><em>Read the instructions before applying.</em></p>
+
+<a href="#membership">Go to Membership Form</a>
+
+<hr>
+
+<h2>1. Lists</h2>
+
+<h3>Documents Required</h3>
+<ul>
+    <li>Student ID card</li>
+    <li>Passport-size photograph</li>
+</ul>
+
+<h3>Application Steps</h3>
+<ol>
+    <li>Choose a membership type</li>
+    <li>Complete the form</li>
+    <li>Visit the library</li>
+</ol>
+
+<h3>ISBN</h3>
+<dl>
+    <dt>ISBN</dt>
+    <dd>International Standard Book Number</dd>
+</dl>
+
+<hr>
+
+<h2>2. Library Hours</h2>
+
+<table border="1">
+    <tr>
+        <th>Day</th>
+        <th>Opening</th>
+        <th>Closing</th>
+    </tr>
+
+    <tr>
+        <td>Monday to Friday</td>
+        <td>9:00 AM</td>
+        <td>6:00 PM</td>
+    </tr>
+
+    <tr>
+        <td>Saturday</td>
+        <td>9:00 AM</td>
+        <td>1:00 PM</td>
+    </tr>
+</table>
+
+<hr>
+
+<h2>3. Inline Frame</h2>
+
+<iframe
+    title="Library notice"
+    srcdoc="<h2>Library Notice</h2><p>Return borrowed books within 14 days.</p>"
+    width="500"
+    height="100">
+</iframe>
+
+<hr>
+
+<h2>4. Membership Form</h2>
+
+<form id="membership">
+
+    <label for="fullname">Full Name:</label>
+    <input type="text" id="fullname"
+           name="fullname" required>
+    <br><br>
+
+    <label for="email">Email:</label>
+    <input type="email" id="email"
+           name="email" required>
+    <br><br>
+
+    <label for="type">Membership:</label>
+    <select id="type" name="membership">
+        <option value="">Select a type</option>
+        <option value="Silver">Silver</option>
+        <option value="Gold">Gold</option>
+        <option value="Platinum">Platinum</option>
+        <option value="Premium">Premium</option>
+    </select>
+    <br><br>
+
+    Reading Mode:
+    <input type="radio" id="print"
+           name="reading" value="Print">
+    <label for="print">Print</label>
+
+    <input type="radio" id="digital"
+           name="reading" value="Digital">
+    <label for="digital">Digital</label>
+    <br><br>
+
+    Interests:
+    <input type="checkbox" id="science"
+           name="interests" value="Science">
+    <label for="science">Science</label>
+
+    <input type="checkbox" id="literature"
+           name="interests" value="Literature">
+    <label for="literature">Literature</label>
+    <br><br>
+
+    <label for="suggestions">Book Suggestions:</label>
+    <br>
+    <textarea id="suggestions"
+              name="suggestions"
+              rows="3" cols="50"></textarea>
+    <br><br>
+
+    <input type="checkbox" id="agreement"
+           name="agreement" required>
+    <label for="agreement">
+        I agree to the library rules.
+    </label>
+    <br><br>
+
+    <button type="submit">Apply</button>
+    <button type="reset">Reset</button>
+
+</form>
+
+<hr>
+
+<h2>HTML Tags to Use</h2>
+
+<h3>BASIC TAGS</h3>
+
+<table border="1">
+    <tr><th>HTML Tag</th><th>Purpose</th></tr>
+    <tr><td>&lt;h1&gt;</td><td>Main heading</td></tr>
+    <tr><td>&lt;h2&gt;</td><td>Section heading</td></tr>
+    <tr><td>&lt;p&gt;</td><td>Paragraph</td></tr>
+    <tr><td>&lt;strong&gt;</td><td>Important text</td></tr>
+    <tr><td>&lt;em&gt;</td><td>Emphasized text</td></tr>
+    <tr><td>&lt;a&gt;</td><td>Jump link</td></tr>
+    <tr><td>&lt;hr&gt;</td><td>Section break</td></tr>
+    <tr><td>&lt;br&gt;</td><td>Line break</td></tr>
+</table>
+
+<h3>LISTS</h3>
+
+<table border="1">
+    <tr><th>HTML Tag</th><th>Purpose</th></tr>
+    <tr><td>&lt;ul&gt; + &lt;li&gt;</td><td>Documents</td></tr>
+    <tr><td>&lt;ol&gt; + &lt;li&gt;</td><td>Application steps</td></tr>
+    <tr><td>&lt;dl&gt;</td><td>Description list</td></tr>
+    <tr><td>&lt;dt&gt;</td><td>Term: ISBN</td></tr>
+    <tr><td>&lt;dd&gt;</td><td>Meaning of ISBN</td></tr>
+</table>
+
+<h3>TABLE</h3>
+
+<table border="1">
+    <tr><th>HTML Tag</th><th>Purpose</th></tr>
